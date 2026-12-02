@@ -77,7 +77,7 @@
     position: absolute;
     z-index: 4;
     left: 50%;
-    bottom: 45px;
+    top: 50px;
     transform: translate(-50%, 25px);
     width: 78%;
     height: 400px;
@@ -114,7 +114,6 @@
 
 /* TEXTBOX CONTENT */
 .valak-info-inner {
-    text-align: justify;
     color: #d9baba;
     font-family: 'Cormorant Garamond', serif;
     font-size: 16px;
@@ -123,6 +122,7 @@
 
 .valak-info-inner h2 {
     margin: 0;
+    text-align: center;
     font-family: 'Cinzel', serif;
     font-size: 19px;
     font-weight: 500;
@@ -135,6 +135,7 @@
     width: 65%;
     height: 1px;
     margin: 15px auto;
+    text-align: justify;
     background: linear-gradient(
         to right,
         transparent,
@@ -149,32 +150,11 @@
 
 .valak-signature {
     margin-top: 15px;
+    text-align: center;
     font-family: 'Cinzel', serif;
     font-size: 12px;
     letter-spacing: 5px;
     color: #d65a63;
-}
-
-/* INSTRUCTION */
-.valak-instruction {
-    position: absolute;
-    bottom: 15px;
-    left: 0;
-    width: 100%;
-    z-index: 3;
-    text-align: center;
-    font-family: 'Cinzel', serif;
-    font-size: 9px;
-    letter-spacing: 4px;
-    color: #e5a1a1;
-    text-shadow: 0 0 8px #000;
-    pointer-events: none;
-    transition: opacity .5s ease;
-}
-
-.valak-table:hover .valak-instruction,
-#valak-toggle:checked + .valak-table .valak-instruction {
-    opacity: 0;
 }
 
 /* SCROLLBAR */
