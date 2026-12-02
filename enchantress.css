@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap');
+
+/* HIDE CHECKBOX */
+#valak-toggle {
+    display: none !important;
+}
+
+/* MAIN TABLE */
+.valak-table {
+    position: relative;
+    width: 600px;
+    height: 600px;
+    margin: 30px auto;
+    overflow: hidden;
+    background: #190505;
+    border: 2px solid #650c12;
+    box-shadow: 0 0 25px #650c1266;
+    isolation: isolate;
+}
+
+/* IMAGE */
+.valak-image {
+    position: absolute;
+    inset: 0;
+    display: block;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.valak-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    transition: 1s ease;
+    filter: brightness(.85) saturate(.85);
+}
+
+.valak-table:hover .valak-image img,
+#valak-toggle:checked + .valak-table .valak-image img {
+    filter: brightness(.45) saturate(.7);
+    transform: scale(1.04);
+}
+
+/* TOP TITLE */
+.valak-title {
+    position: absolute;
+    top: 25px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    z-index: 3;
+    pointer-events: none;
+    color: #f1c5c5;
+    text-shadow: 0 0 12px #9e101b, 0 2px 5px #000;
+}
+
+.valak-title span {
+    display: block;
+    font-family: 'Cinzel', serif;
+    font-size: 42px;
+    letter-spacing: 12px;
+}
+
+.valak-title small {
+    display: block;
+    margin-top: 5px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 13px;
+    letter-spacing: 6px;
+    color: #d58b8b;
+}
+
+/* HOVER TEXTBOX */
+.valak-info {
+    position: absolute;
+    z-index: 4;
+    left: 50%;
+    bottom: 45px;
+    transform: translate(-50%, 25px);
+    width: 78%;
+    height: 260px;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow: auto;
+
+    background: linear-gradient(
+        135deg,
+        rgba(30, 3, 5, .94),
+        rgba(83, 7, 13, .88),
+        rgba(25, 3, 5, .96)
+    );
+
+    border: 1px solid #a52a32;
+    box-shadow: 0 0 25px #a0000066;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .7s ease,
+                transform .7s ease,
+                visibility .7s;
+}
+
+/* REVEAL ON HOVER */
+.valak-table:hover .valak-info,
+
+/* KEEP OPEN WHEN CLICKED */
+#valak-toggle:checked + .valak-table .valak-info {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+}
+
+/* TEXTBOX CONTENT */
+.valak-info-inner {
+    text-align: center;
+    color: #d9baba;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.valak-info-inner h2 {
+    margin: 0;
+    font-family: 'Cinzel', serif;
+    font-size: 19px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    color: #e5a1a1;
+    text-shadow: 0 0 8px #a00000;
+}
+
+.valak-divider {
+    width: 65%;
+    height: 1px;
+    margin: 15px auto;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #c34b53,
+        transparent
+    );
+}
+
+.valak-info-inner p {
+    margin: 12px 0;
+}
+
+.valak-signature {
+    margin-top: 15px;
+    font-family: 'Cinzel', serif;
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: #d65a63;
+}
+
+/* INSTRUCTION */
+.valak-instruction {
+    position: absolute;
+    bottom: 15px;
+    left: 0;
+    width: 100%;
+    z-index: 3;
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-size: 9px;
+    letter-spacing: 4px;
+    color: #e5a1a1;
+    text-shadow: 0 0 8px #000;
+    pointer-events: none;
+    transition: opacity .5s ease;
+}
+
+.valak-table:hover .valak-instruction,
+#valak-toggle:checked + .valak-table .valak-instruction {
+    opacity: 0;
+}
+
+/* SCROLLBAR */
+.valak-info::-webkit-scrollbar {
+    width: 3px;
+}
+
+.valak-info::-webkit-scrollbar-thumb {
+    background: #8d252d;
+}
+
+.valak-info::-webkit-scrollbar-track {
+    background: #210608;
+}
