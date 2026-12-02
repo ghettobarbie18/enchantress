@@ -158,6 +158,14 @@
     color: #d65a63;
 }
 
+.val-speech {
+    font-family: "Eagle Lake", serif;
+    font-weight: 400;
+    font-size: 14px;
+    color: 
+    font-style: normal;
+}
+
 /* SCROLLBAR */
 .valak-info::-webkit-scrollbar {
     width: 3px;
